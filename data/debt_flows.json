@@ -899,7 +899,7 @@
       "type": "secondary",
       "investor": "foreign",
       "instrument": "bond",
-      "net_egp_million": 0.0,
+      "net_egp_million": -3.7,
       "source": "https://foudalens.com/en/trading-summary",
       "measure": "net_buy_minus_sell",
       "data_origin": "third_party_egx_attribution"
@@ -909,7 +909,7 @@
       "type": "secondary",
       "investor": "arab",
       "instrument": "tbill",
-      "net_egp_million": 0.0,
+      "net_egp_million": 337.0,
       "source": "https://foudalens.com/en/trading-summary",
       "measure": "net_buy_minus_sell",
       "data_origin": "third_party_egx_attribution"
@@ -919,7 +919,7 @@
       "type": "secondary",
       "investor": "foreign",
       "instrument": "tbill",
-      "net_egp_million": 0.0,
+      "net_egp_million": 5350.0,
       "source": "https://foudalens.com/en/trading-summary",
       "measure": "net_buy_minus_sell",
       "data_origin": "third_party_egx_attribution"
