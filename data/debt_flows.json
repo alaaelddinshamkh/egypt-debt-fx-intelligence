@@ -963,8 +963,48 @@
       "source": "https://foudalens.com/en/trading-summary",
       "measure": "net_buy_minus_sell",
       "data_origin": "third_party_egx_attribution"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "secondary",
+      "investor": "arab",
+      "instrument": "bond",
+      "net_egp_million": -0.015,
+      "source": "https://foudalens.com/en/trading-summary",
+      "measure": "net_buy_minus_sell",
+      "data_origin": "third_party_egx_attribution"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "secondary",
+      "investor": "foreign",
+      "instrument": "bond",
+      "net_egp_million": 1180.0,
+      "source": "https://foudalens.com/en/trading-summary",
+      "measure": "net_buy_minus_sell",
+      "data_origin": "third_party_egx_attribution"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "secondary",
+      "investor": "arab",
+      "instrument": "tbill",
+      "net_egp_million": -2020.0,
+      "source": "https://foudalens.com/en/trading-summary",
+      "measure": "net_buy_minus_sell",
+      "data_origin": "third_party_egx_attribution"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "secondary",
+      "investor": "foreign",
+      "instrument": "tbill",
+      "net_egp_million": 9190.0,
+      "source": "https://foudalens.com/en/trading-summary",
+      "measure": "net_buy_minus_sell",
+      "data_origin": "third_party_egx_attribution"
     }
   ],
   "note": "Net securities trading in EGP millions, not actual FX outflow; third-party reported EGX data. Gross buy/sell by instrument not provided.",
-  "latest_session": "2026-12-01"
+  "latest_session": "2026-12-02"
 }
